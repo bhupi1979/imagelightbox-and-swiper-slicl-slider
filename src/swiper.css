@@ -1,0 +1,81 @@
+.gallery-wrapper {
+    
+  max-width: 1020px;
+  width: 100%;
+  margin: 0 auto;
+  
+   overflow: visible;
+  padding-bottom: 60px; /* Space for dots */
+}
+
+.my-swiper {
+  border-radius: 10px;
+
+}
+
+/* Images */
+.my-swiper img {
+    height: 500px;
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  
+  
+}
+
+/* Dots (pagination) */
+.my-swiper .swiper-pagination .swiper-pagination-clickable .swiper-pagination-bullets .swiper-pagination-horizontal{
+  bottom: -50px !important;
+   position:absolute;
+  text-align: center;
+  width: 100%;
+  z-index: 10;
+}
+
+.my-swiper .swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  background-color: rgb(24, 4, 82);
+  opacity: 1;
+}
+
+.my-swiper .swiper-pagination-bullet-active {
+  background-color: red;
+}
+
+/* Arrows */
+.my-swiper .swiper-button-prev::after,
+.my-swiper .swiper-button-next::after {
+  color: blue;
+  font-size: 28px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1000;
+    
+
+  position: absolute;
+}
+
+.my-swiper .swiper-button-prev::after {
+  left: -40px;
+}
+
+.my-swiper .swiper-button-next::after {
+  right: -40px;
+}
+
+/* Responsive */
+@media (max-width: 1020px) {
+  .my-swiper .swiper-button-prev {
+    left: -20px;
+  }
+
+  .my-swiper .swiper-button-next {
+    right: -20px;
+  }
+
+  .my-swiper .swiper-pagination-bullet {
+    width: 10px;
+    height: 10px;
+  }
+}
